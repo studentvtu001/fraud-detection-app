@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+backend/venv/
+venv/
+env/
+.env
+.venv
+
+# Database (recreated on startup)
+backend/database.db
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (frontend dev only, not needed for deployment)
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
